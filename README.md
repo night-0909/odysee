@@ -1,5 +1,5 @@
 # odysee
-Export videos informations and comments
+Export Odysee videos informations and comments
 
 videos.py : export videos informations of an Odysee channel<br />
 comment.py : export comments of videos of an Odysee channel<br />
